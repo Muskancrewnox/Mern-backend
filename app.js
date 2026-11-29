@@ -7,7 +7,12 @@ const fs = require('fs')
 const cors = require('cors')
 app.use(cors(
     {
-        origin: ["http://localhost:5173", "http://localhost:5174"]
+        origin: [
+            "http://localhost:5173",
+            "http://localhost:5174",
+            "https://mern-blog-sand-nu.vercel.app",
+            "https://mern-blog-sand-nu.vercel.app/"
+        ]
     }
 ))
 app.use(express.json())
