@@ -141,8 +141,9 @@ app.patch('/blog/:id', upload.single('image'), async (req, res) => {
 })
 
 app.use("/storage", express.static("./storage"));
-app.listen(process.env.PORT, () => {
-    console.log("server is running on port 3000");
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => {
+    console.log(`server is running on port ${PORT}`);
 });
 
 // mongodb+srv://muskanagrawal614:<db_password>@cluster0.2inxx.mongodb.net/?appName=Cluster0
